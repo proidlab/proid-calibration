@@ -1,0 +1,38 @@
+{
+  "version": 20260609001,
+  "devices": [
+    {
+      "serial": "608a3f4e1495eb2e12cbc5f286b7ce07892db764736cbdc3308b229237489709",
+      "magnification": {
+        "zoom2x": 1199954,
+        "zoom4x": 6029
+      },
+      "focus": {
+        "zoom2x": -11199,
+        "zoom4x": -11348
+      }
+    },
+    {
+      "serial": "d29a301c16ac8cc0a0936cc2e4e433c984eb84e1af6da821288084a7911e0968",
+      "magnification": {
+        "zoom2x": 1199954,
+        "zoom4x": 6029
+      },
+      "focus": {
+        "zoom2x": -11199,
+        "zoom4x": -11348
+      }
+    },
+    {
+      "serial": "ee1a35d1ac24b14673a0f1d86cb12dad904ea2f7673c633a41b3f381cb26c4fa",
+      "magnification": {
+        "zoom2x": 1199954,
+        "zoom4x": 6029
+      },
+      "focus": {
+        "zoom2x": -11199,
+        "zoom4x": -11348
+      }
+    }
+  ]
+}
